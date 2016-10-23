@@ -11,7 +11,7 @@ git rebase
 You rebase as usual.
 
     git fetch
-    ´git checkout -b my-rebased-branch-name` # create new branch to avoid force pushing
+    git checkout -b my-rebased-branch-name` # create new branch to avoid force pushing
     git rebase upstream/master # rebase, this assumes you've got upstream remote setup.
 
 Then you can push the branch as usual. :-)
