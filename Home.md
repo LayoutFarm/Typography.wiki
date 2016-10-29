@@ -15,3 +15,8 @@ You rebase as usual.
     git rebase upstream/master # rebase, this assumes you've got upstream remote setup.
 
 Then you can push the branch as usual. :-)
+
+---
+others
+
+http://typedrawers.com
