@@ -20,3 +20,7 @@ Then you can push the branch as usual. :-)
 others
 
 http://typedrawers.com
+
+http://kanji-database.sourceforge.net/fonts/opentype.html
+
+http://ilovetypography.com/
