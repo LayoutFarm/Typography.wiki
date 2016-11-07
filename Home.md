@@ -4,6 +4,8 @@ good read:
 
 https://www.microsoft.com/typography/developers/opentype/default.htm
 
+https://maxradi.us/documents/uniscribe/
+
 ---
 git rebase
 
