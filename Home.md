@@ -28,3 +28,14 @@ http://typedrawers.com
 http://kanji-database.sourceforge.net/fonts/opentype.html
 
 http://ilovetypography.com/
+
+---
+true type hinting
+
+http://www.truetype-typography.com/tthints.htm
+
+http://blog.typekit.com/2010/12/14/a-closer-look-at-truetype-hinting/
+
+https://www.microsoft.com/typography/hinting/tutorial.htm
+
+https://www.microsoft.com/typography/otspec/ttinst.htm
