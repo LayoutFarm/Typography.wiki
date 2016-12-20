@@ -1,6 +1,8 @@
-Welcome to the FontRasterizer wiki!
+Welcome to the C# Typography wiki!
 ---
 good read:
+
+http://blog.typekit.com/2010/12/08/type-rendering-font-outlines-and-file-formats/
 
 https://www.microsoft.com/typography/developers/opentype/default.htm
 
