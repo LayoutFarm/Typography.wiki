@@ -2,6 +2,8 @@ Welcome to the C# Typography wiki!
 ---
 good read:
 
+http://www.antigrain.com/research/font_rasterization/
+
 http://blog.typekit.com/2010/12/08/type-rendering-font-outlines-and-file-formats/
 
 https://www.microsoft.com/typography/developers/opentype/default.htm
