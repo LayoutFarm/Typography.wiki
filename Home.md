@@ -1,4 +1,4 @@
-Welcome to the C# Typography wiki!
+Welcome to the PixelFarm Typography wiki!
 ---
 good read:
 
