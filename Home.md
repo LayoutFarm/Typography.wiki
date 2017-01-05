@@ -14,6 +14,7 @@ https://blogs.msdn.microsoft.com/fontblog/2005/11/08/where-does-96-dpi-come-from
 
 https://github.com/deanhume/typography
 
+https://www.tug.org/TUGboat/tb24-3/lemberg.pdf
 ---
 git rebase
 
