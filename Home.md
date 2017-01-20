@@ -16,6 +16,10 @@ https://github.com/deanhume/typography
 
 https://www.tug.org/TUGboat/tb24-3/lemberg.pdf
 
+https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fonts-12ba6cd2369#.4q4al52ar
+
+https://www.microsoft.com/en-us/Typography/FontVariationsAnnouncement.aspx
+
 ---
 triangulation
 
