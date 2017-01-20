@@ -17,6 +17,16 @@ https://github.com/deanhume/typography
 https://www.tug.org/TUGboat/tb24-3/lemberg.pdf
 
 ---
+triangulation
+
+- https://en.wikipedia.org/wiki/Delaunay_triangulation
+
+
+- Sweep-line algorithm for constrained Delaunay triangulation
+Authors: 	V. Domiter 	Department of Computer Science, Faculty of Electrical Engineering and Computer Sciences, University of Maribor, SI 2000 Maribor, Slovenia
+	B. Zalik 	Department of Computer Science, Faculty of Electrical Engineering and Computer Sciences, University of Maribor, SI 2000 Maribor, Slovenia
+
+---
 git rebase
 
 
