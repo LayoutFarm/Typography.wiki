@@ -68,3 +68,8 @@ https://www.microsoft.com/typography/otspec/ttinst.htm
 fontTools note
 
 ![fonttools](https://cloud.githubusercontent.com/assets/7447159/23100805/f153ba4c-f6bb-11e6-9a72-07bb6a951407.png)
+
+---
+text shaping 
+
+http://www.panl10n.net/Presentations/Cambodia/Pema/LocalizationofLinux(Bhutan).pdf
