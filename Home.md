@@ -20,7 +20,14 @@ https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fon
 
 https://www.microsoft.com/en-us/Typography/FontVariationsAnnouncement.aspx
 
+---
+opentype
+
 http://www.makeuseof.com/tag/otf-vs-ttf-fonts-one-better/
+
+http://opentypecookbook.com/index.html
+
+https://www.iro.umontreal.ca/~boyer/typophile/doc/lookups.html
 
 ---
 triangulation
