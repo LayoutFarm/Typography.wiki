@@ -1,4 +1,5 @@
-from https://support.microsoft.com/en-us/kb/241020
+This is not my article.
+I graped it from https://support.microsoft.com/en-us/kb/241020, the link may be death
 
 # How To Translate Unicode Character Codes to TrueType Glyph Indices in Windows 95
 
