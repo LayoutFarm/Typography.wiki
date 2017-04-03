@@ -1,4 +1,4 @@
-Welcome to the PixelFarm Typography wiki!
+Welcome to the Typography wiki!
 ---
 good read:
 
