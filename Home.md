@@ -91,3 +91,5 @@ http://www.panl10n.net/Presentations/Cambodia/Pema/LocalizationofLinux(Bhutan).p
 I18N
 
 http://chinese-characters.net/default.asp?roomx=FAQ
+
+https://www.hebrewsyntax.org/bbh2/bbh2_supplement.pdf
