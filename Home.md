@@ -85,3 +85,9 @@ fontTools note
 text shaping 
 
 http://www.panl10n.net/Presentations/Cambodia/Pema/LocalizationofLinux(Bhutan).pdf
+
+---
+
+I18N
+
+http://chinese-characters.net/
