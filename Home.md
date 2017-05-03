@@ -35,6 +35,12 @@ SVG: text
 https://www.w3.org/TR/SVG2/text.html
 
 ---
+
+Pomax' CFF article
+
+https://pomax.github.io/CFF-glyphlet-fonts/
+
+---
 triangulation
 
 - https://en.wikipedia.org/wiki/Delaunay_triangulation
