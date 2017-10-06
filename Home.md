@@ -99,3 +99,16 @@ I18N
 http://chinese-characters.net/default.asp?roomx=FAQ
 
 https://www.hebrewsyntax.org/bbh2/bbh2_supplement.pdf
+
+--
+Note on Century font
+
+![test_century](https://cloud.githubusercontent.com/assets/7447159/25046519/1a7ca242-215c-11e7-90ef-fda5355de788.png)
+
+_pic 1: '2' glyph, Century font, Gdi+ version_ 
+
+
+ 
+![test_century](https://cloud.githubusercontent.com/assets/7447159/25046658/e1f38444-215c-11e7-9431-861343bc5355.png)
+
+_pic 2: Century font, 240 pt, Notepad [1] vs Typography  [2], see red rectangle, this is a characteristic of this glyph (starts with OFF-CURVE point and ends with OFF-CURVE point)_
