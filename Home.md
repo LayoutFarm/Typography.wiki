@@ -100,7 +100,8 @@ http://chinese-characters.net/default.asp?roomx=FAQ
 
 https://www.hebrewsyntax.org/bbh2/bbh2_supplement.pdf
 
---
+---
+
 Note on Century font
 
 ![test_century](https://cloud.githubusercontent.com/assets/7447159/25046519/1a7ca242-215c-11e7-90ef-fda5355de788.png)
