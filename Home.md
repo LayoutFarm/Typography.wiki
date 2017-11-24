@@ -100,6 +100,13 @@ http://chinese-characters.net/default.asp?roomx=FAQ
 
 https://www.hebrewsyntax.org/bbh2/bbh2_supplement.pdf
 
+
+.NET's Graphics.DrawString() VS TextRenderer.DrawText()
+
+https://stackoverflow.com/questions/8283631/graphics-drawstring-vs-textrenderer-drawtextwhich-can-deliver-better-quality
+
+
+
 ---
 
 Note on Century font
