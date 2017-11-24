@@ -20,6 +20,8 @@ https://medium.com/@tiro/https-medium-com-tiro-introducing-opentype-variable-fon
 
 https://www.microsoft.com/en-us/Typography/FontVariationsAnnouncement.aspx
 
+http://v1.jontangerine.com/log/2007/10/smoothing-out-the-creases-in-web-fonts
+
 ---
 opentype
 
