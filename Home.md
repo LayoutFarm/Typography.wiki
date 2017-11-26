@@ -22,6 +22,10 @@ https://www.microsoft.com/en-us/Typography/FontVariationsAnnouncement.aspx
 
 http://v1.jontangerine.com/log/2007/10/smoothing-out-the-creases-in-web-fonts
 
+http://www.creativebloq.com/typography/what-is-typography-123652
+
+http://www.creativebloq.com/graphic-design-tips/best-free-fonts-for-designers-1233380
+
 ---
 opentype
 
