@@ -26,6 +26,8 @@ http://www.creativebloq.com/typography/what-is-typography-123652
 
 http://www.creativebloq.com/graphic-design-tips/best-free-fonts-for-designers-1233380
 
+https://docs.microsoft.com/en-us/dotnet/framework/winforms/advanced/how-to-obtain-font-metrics
+
 ---
 opentype
 
