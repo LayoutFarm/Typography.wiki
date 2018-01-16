@@ -39,6 +39,7 @@ https://www.iro.umontreal.ca/~boyer/typophile/doc/lookups.html
 
 https://msdn.microsoft.com/en-us/library/windows/desktop/dd374094(v=vs.85).aspx
 
+https://www.typotheque.com/articles/hinting
 
 ---
 SVG: text
@@ -51,7 +52,7 @@ Pomax' CFF article
 
 https://pomax.github.io/CFF-glyphlet-fonts/
 
-https://www.typotheque.com/articles/hinting
+
 
 ---
 triangulation
