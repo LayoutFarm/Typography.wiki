@@ -41,6 +41,8 @@ https://msdn.microsoft.com/en-us/library/windows/desktop/dd374094(v=vs.85).aspx
 
 https://www.typotheque.com/articles/hinting
 
+https://simoncozens.github.io/fonts-and-layout/opentype.html
+
 ---
 SVG: text
 
