@@ -1,6 +1,6 @@
 This is NOT my article.
 
-I grabed it from https://support.microsoft.com/en-us/kb/241020
+I grabbed it from https://support.microsoft.com/en-us/kb/241020
 
 ---
 
