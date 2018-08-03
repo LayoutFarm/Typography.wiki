@@ -43,6 +43,11 @@ https://www.typotheque.com/articles/hinting
 
 https://simoncozens.github.io/fonts-and-layout/opentype.html
 
+
+How Typography Determines Readability: Serif vs. Sans Serif, and How To Combine Fonts.
+https://medium.freecodecamp.org/how-typography-determines-readability-serif-vs-sans-serif-and-how-to-combine-fonts-629a51ad8cce
+
+
 ---
 SVG: text
 
