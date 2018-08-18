@@ -28,6 +28,8 @@ http://www.creativebloq.com/graphic-design-tips/best-free-fonts-for-designers-12
 
 https://docs.microsoft.com/en-us/dotnet/framework/winforms/advanced/how-to-obtain-font-metrics
 
+https://damieng.com/blog/2013/06/02/typography-on-the-microsoft-campus
+
 ---
 opentype
 
