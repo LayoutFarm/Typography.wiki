@@ -149,6 +149,20 @@ _pic 1: '2' glyph, Century font, Gdi+ version_
 _pic 2: Century font, 240 pt, Notepad [1] vs Typography  [2], see red rectangle, this is a characteristic of this glyph (starts with OFF-CURVE point and ends with OFF-CURVE point)_
 
 
+Note on Montserrat font (https://github.com/JulietaUla/Montserrat)
+Some glyphs (eg. 0 glyph)  starts with OFF curve and ends with ON curve
+---
+ 
+
+![montserrat_01](https://user-images.githubusercontent.com/7447159/44777674-60fdcf00-aba5-11e8-8054-c45f29e0985f.png)
+
+_pic 1: Before, incorrect rendering_
+
+![montserrat_02](https://user-images.githubusercontent.com/7447159/44777673-60fdcf00-aba5-11e8-97c0-98c33ee5dce7.png)
+
+_pic 2: After_
+
+
 ---
 old swapping bit code
     static ushort SwapBytes(ushort x)
