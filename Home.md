@@ -32,6 +32,8 @@ https://damieng.com/blog/2013/06/02/typography-on-the-microsoft-campus
 
 http://www.unicode.org/charts/PDF/U1D100.pdf
 
+http://milde.users.sourceforge.net/LUCR/Math/
+
 ---
 opentype
 
