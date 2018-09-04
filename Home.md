@@ -202,3 +202,8 @@ old swapping bit code
 Read more...
 
 https://kaonashi-tyc.github.io/2017/04/06/zi2zi.html
+
+
+---
+
+https://www.prepressure.com/pdf/basics/fonts
