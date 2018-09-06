@@ -207,3 +207,35 @@ https://kaonashi-tyc.github.io/2017/04/06/zi2zi.html
 ---
 
 https://www.prepressure.com/pdf/basics/fonts
+
+
+---
+
+**What happen when we post a dieresis(¨) into textbox**
+
+---
+
+First, I will test it with tahoma font.
+
+![cmm_5](https://user-images.githubusercontent.com/7447159/45128396-09182700-b1a8-11e8-908c-dfbb4d52eac7.png)
+
+_pic 1: Tahoma, dieresis, glyph index=142_
+
+The following gif shows step-by-step...
+
+---
+![2018-09-06_07-41-01](https://user-images.githubusercontent.com/7447159/45128446-44b2f100-b1a8-11e8-9d8a-0e39f5d9e1d7.gif)
+
+_pic 2: dieresis, codepoint 168 => cmap => glyph index = 142_
+
+
+
+
+ 
+
+
+
+
+
+
+
