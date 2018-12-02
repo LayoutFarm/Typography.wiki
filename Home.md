@@ -228,7 +228,8 @@ The following gif shows step-by-step...
 
 _pic 2: dieresis, codepoint 168 => cmap => glyph index = 142_
 
-
+---
+https://www.youtube.com/watch?v=QrNi9FmdlxY
 
 
  
