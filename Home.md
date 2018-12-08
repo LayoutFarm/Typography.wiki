@@ -190,7 +190,7 @@ _pic 2: after_
 
 
 
-
+---
 
 old swapping bit code
     static ushort SwapBytes(ushort x)
