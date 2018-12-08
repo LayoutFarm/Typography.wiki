@@ -167,6 +167,31 @@ _pic 2: After_
 
 
 ---
+Note on  MatterHacker's FontsAlfa_Slab.ttf
+
+(see https://github.com/MatterHackers/MatterControl/issues/4066)
+
+Before:
+ 
+![fixing_ttf0](https://user-images.githubusercontent.com/7447159/49680059-14d6fa80-fac3-11e8-84c0-d0ae0e8f7602.png)
+
+_pic 0: before fixing, Error_
+
+---
+
+![fixing_ttf](https://user-images.githubusercontent.com/7447159/49676628-01b93000-faad-11e8-8cc8-e23c4a9c55ca.png)
+
+_pic 1: before fixing, FontsAlfa_Slab.ttf_
+
+---
+![fixing_ttf2](https://user-images.githubusercontent.com/7447159/49676627-01b93000-faad-11e8-9b43-f9a555525924.png)
+
+_pic 2: after_
+
+
+
+
+
 old swapping bit code
     static ushort SwapBytes(ushort x)
         {
