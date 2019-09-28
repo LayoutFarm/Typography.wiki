@@ -262,7 +262,7 @@ https://www.youtube.com/watch?v=DiCRx1_Ovok
 
 
 
-
+https://www.istartedsomething.com/20120303/cleartype-takes-a-back-seat-for-windows-8-metro/
 
 
 
