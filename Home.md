@@ -255,12 +255,19 @@ _pic 2: dieresis, codepoint 168 => cmap => glyph index = 142_
 
 ---
 
+Graphics Design: 
+
+
 https://www.youtube.com/watch?v=DiCRx1_Ovok
 
 
 http://www.instantshift.com/2019/09/06/world-of-typography-infographic/
 
+
+
 https://www.youtube.com/watch?v=sByzHoiYFX0
+
+https://www.youtube.com/watch?v=QrNi9FmdlxY 
 
 ---
 
