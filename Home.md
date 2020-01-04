@@ -258,8 +258,11 @@ _pic 2: dieresis, codepoint 168 => cmap => glyph index = 142_
 https://www.youtube.com/watch?v=DiCRx1_Ovok
 
 
- http://www.instantshift.com/2019/09/06/world-of-typography-infographic/
+http://www.instantshift.com/2019/09/06/world-of-typography-infographic/
 
+https://www.youtube.com/watch?v=sByzHoiYFX0
+
+---
 
 
 https://www.istartedsomething.com/20120303/cleartype-takes-a-back-seat-for-windows-8-metro/
