@@ -264,8 +264,10 @@ https://www.youtube.com/watch?v=sByzHoiYFX0
 
 ---
 
+ClearType  discussion
 
 https://www.istartedsomething.com/20120303/cleartype-takes-a-back-seat-for-windows-8-metro/
 
+https://github.com/microsoft/microsoft-ui-xaml/issues/768
 
 
