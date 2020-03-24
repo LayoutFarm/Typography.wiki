@@ -278,3 +278,7 @@ https://www.istartedsomething.com/20120303/cleartype-takes-a-back-seat-for-windo
 https://github.com/microsoft/microsoft-ui-xaml/issues/768
 
 
+---
+
+https://www.w3.org/TR/css-writing-modes-3/
+
