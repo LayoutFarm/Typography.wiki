@@ -56,6 +56,7 @@ https://medium.freecodecamp.org/how-typography-determines-readability-serif-vs-s
 The-anatomy-of-a-thousand-typefaces
 https://medium.com/@getflourish/the-anatomy-of-a-thousand-typefaces-f7b9088eed1
 
+https://r12a.github.io/
 ---
 SVG: text
 
